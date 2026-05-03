@@ -1,0 +1,201 @@
+/api/v1/users
+/api/v1/products
+/api/v2/auth/login
+/api/v2/auth/logout
+/api/v1/orders
+/api/v1/settings
+/dashboard
+/dashboard/analytics
+/dashboard/settings
+/profile/edit
+/profile/picture
+/home
+/index.html
+/about
+/contact
+/search?q=shoes
+/search?q=laptop
+/search?q=phone
+/products?category=electronics
+/products?sort=price
+/cart
+/checkout
+/checkout/confirm
+/login
+/register
+/forgot-password
+/reset-password
+/404
+/500
+/sitemap.xml
+/robots.txt
+/favicon.ico
+/static/css/main.css
+/static/js/app.js
+/static/images/logo.png
+/uploads/avatar.jpg
+/downloads/report.pdf
+/admin/dashboard
+/admin/users
+/admin/settings
+document.title
+document.URL
+document.domain
+document.referrer
+document.cookie
+document.getElementById
+document.querySelector
+document.createElement
+document.body
+document.head
+window.location.href
+window.location.hash
+window.location.search
+window.location.pathname
+window.innerWidth
+window.innerHeight
+window.scrollY
+window.scrollX
+window.history.back
+window.history.forward
+window.localStorage
+window.sessionStorage
+window.navigator.userAgent
+window.navigator.language
+window.open
+window.close
+window.alert
+window.confirm
+window.setTimeout
+window.setInterval
+click
+submit
+change
+input
+focus
+blur
+keydown
+keyup
+keypress
+mousedown
+mouseup
+mouseover
+mouseout
+mousemove
+scroll
+resize
+load
+unload
+DOMContentLoaded
+touchstart
+touchend
+touchmove
+drag
+dragstart
+dragend
+drop
+copy
+paste
+cut
+contextmenu
+dblclick
+wheel
+animationstart
+animationend
+transitionend
+Submit
+Cancel
+Login
+Logout
+Register
+Search
+Loading...
+Please wait
+Error 404
+Page not found
+Success
+Invalid input
+Required field
+Password must be 8 characters
+Email already exists
+Username taken
+Welcome back
+Session expired
+Access denied
+Not authorized
+Internal server error
+Bad request
+OK
+true
+false
+null
+undefined
+200
+404
+500
+201
+400
+401
+403
+application/json
+text/html
+text/plain
+multipart/form-data
+UTF-8
+type=text
+type=password
+type=email
+type=submit
+type=button
+type=checkbox
+type=radio
+type=file
+type=hidden
+class=container
+class=btn
+class=btn-primary
+class=nav
+class=header
+class=footer
+class=modal
+class=alert
+class=form-control
+id=main
+id=header
+id=footer
+id=nav
+id=content
+id=sidebar
+id=modal
+id=form
+id=search
+id=username
+id=password
+id=email
+href=#
+href=/home
+href=/about
+href=/contact
+src=/images/logo.png
+src=/images/banner.jpg
+src=/static/js/main.js
+src=/static/css/style.css
+alt=logo
+alt=banner
+placeholder=Enter your email
+placeholder=Search...
+placeholder=Enter password
+GET /api/v1/users HTTP/1.1
+POST /api/v1/login HTTP/1.1
+PUT /api/v1/users/1 HTTP/1.1
+DELETE /api/v1/users/1 HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer token
+Accept: application/json
+Cache-Control: no-cache
+{"username": "john"}
+{"email": "john@example.com"}
+{"status": "active"}
+{"page": 1, "limit": 10}
+{"sort": "asc"}
+{"filter": "recent"}
